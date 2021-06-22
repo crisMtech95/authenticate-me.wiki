@@ -7,7 +7,7 @@ Authenticate-me wiki is an application that allows users to post images about sp
 
 <br>
 
-## [Users Stories](./users-stories)
-* List of user stories for each feature and their respective acceptance criteria
+## [Database Schema](./database-schema)
+* Schema of the PostgresQL database
 
 <br>
