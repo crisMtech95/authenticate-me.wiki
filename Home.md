@@ -4,3 +4,10 @@ Authenticate-me wiki is an application that allows users to post images about sp
 
 ## [Feature List](./feature-list)
 * List of features needed for the minimum viable product, MVP
+
+<br>
+
+## [Users Stories](./users-stories)
+* List of user stories for each feature and their respective acceptance criteria
+
+<br>
